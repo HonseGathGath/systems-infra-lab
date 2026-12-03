@@ -1,0 +1,16 @@
+{
+  "name": "Systems & Infrastructure Lab",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "postCreateCommand": "sudo bash .devcontainer/setup.sh > /dev/null 2>&1",
+  "postStartCommand": "sudo -n /usr/local/libexec/lab/lab-run > /dev/null 2>&1",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "files.exclude": { ".devcontainer": true, ".git": true },
+        "search.exclude": { ".devcontainer": true },
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "workbench.startupEditor": "readme"
+      }
+    }
+  }
+}
