@@ -7,7 +7,7 @@ A safe, disposable Linux machine with a few things deliberately broken. Your job
 The lab is already set up. Open the terminal (the black box at the bottom of the screen) and type:
 
 ```
-cd lab
+cd ~/lab
 ls
 ```
 
