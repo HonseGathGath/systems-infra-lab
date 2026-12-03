@@ -25,7 +25,7 @@ cat > "$LAB/boss-level" <<'INNER'
 PATH=/nonexistent exec /bin/bash --norc
 INNER
 chmod +x "$LAB/boss-level"
-echo "You found the treasure. The secret word is: SYSTEMS" > "$LAB/maze/a/b/c/d/treasure.txt"
+echo "You found the treasure. The secret word is: SAMBOUSA" > "$LAB/maze/a/b/c/d/treasure.txt"
 
 chown -R "$U":"$(id -gn "$U")" "$LAB"
 chmod 000 "$LAB/notes.txt"
